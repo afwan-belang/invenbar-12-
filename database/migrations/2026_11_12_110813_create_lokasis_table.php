@@ -11,9 +11,9 @@ return new class extends Migration
      */
     public function up(): void
     {
-        Schema::create('lokasis', function (Blueprint $table) {
+       Schema::create('lokasis', function (Blueprint $table) {
             $table->id();
-            $table->create('nama_lokasi', 100);
+            $table->string('nama_lokasi', 100);
             $table->timestamps();
         });
     }
