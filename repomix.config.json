@@ -1,0 +1,62 @@
+{
+  "$schema": "https://repomix.com/schemas/latest/schema.json",
+  "input": {
+    "maxFileSize": 52428800
+  },
+  "output": {
+    "filePath": "repomix-output.xml",
+    "style": "xml",
+    "parsableStyle": false,
+    "fileSummary": true,
+    "directoryStructure": true,
+    "files": true,
+    "removeComments": false,
+    "removeEmptyLines": false,
+    "compress": false,
+    "topFilesLength": 5,
+    "showLineNumbers": true,
+    "copyToClipboard": false
+  },
+  "include": [
+    "app/**/*",
+    "bootstrap/app.php",
+    "bootstrap/providers.php",
+    "config/**/*",
+    "database/factories/**/*",
+    "database/migrations/**/*",
+    "database/seeders/**/*",
+    "resources/**/*",
+    "routes/**/*",
+    "tests/**/*",
+    ".env.example",
+    "composer.json",
+    "package.json",
+    "phpunit.xml",
+    "README.md",
+    "vite.config.js"
+  ],
+  "ignore": {
+    "useGitignore": true,
+    "useDefaultPatterns": true,
+    "customPatterns": [
+      ".env",
+      ".env.*",
+      "!.env.example",
+      "vendor/**",
+      "node_modules/**",
+      "bootstrap/cache/**",
+      "storage/**",
+      "database/*.sqlite",
+      "public/bootstrap/**",
+      "public/build/**",
+      "public/images/**",
+      "composer.lock",
+      "package-lock.json",
+      "repomix-output.xml",
+      "tree.txt"
+    ]
+  },
+  "security": {
+    "enableSecurityCheck": true
+  }
+}

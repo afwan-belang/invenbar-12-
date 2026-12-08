@@ -30,10 +30,11 @@ return [
 
     'disks' => [
 
-        'local' => [
+        'gambar-barang' => [
             'driver' => 'local',
-            'root' => storage_path('app/private'),
-            'serve' => true,
+            'root' => public_path('gambar-barang'),
+            'url' => env('App URL') . '/gambar-barang',
+            'visibility' => 'public',
             'throw' => false,
             'report' => false,
         ],

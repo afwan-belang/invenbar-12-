@@ -21,6 +21,7 @@ Route::middleware('auth')->group(function () {
     Route::resource('user', UserController::class);
     Route::resource('kategori', KategoriController::class);
     Route::resource('lokasi', LokasiController::class);
+    Route::get('/barang/laporan', [BarangController::class, 'cetakLaporan'])->name('barang.laporan');
     Route::resource('barang', BarangController::class);
 });
 
